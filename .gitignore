@@ -1,0 +1,12 @@
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.env
+
+# Raw LinkedIn files are too large for GitHub; see prepare_linkedin_data.py
+data/raw/
+
+# Keep school and personal files out of the repo
+*.docx
+*.pdf
+*.pptx
